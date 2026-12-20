@@ -1,10 +1,10 @@
 terraform {
-  required_version = "1.16.6"
+  required_version = "1.17.3"
 
   required_providers {
     cloudflare = {
       source  = "cloudflare/cloudflare"
-      version = "5.28.0"
+      version = "5.30.0"
     }
     local = {
       source  = "hashicorp/local"
